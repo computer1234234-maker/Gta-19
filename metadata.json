@@ -1,0 +1,6 @@
+{
+  "name": "СЕКТОР III",
+  "description": "3D игра в открытом мире в стиле эпохи GTA III: угон автомобилей, сюжетные миссии, русская озвучка и семантический сканер.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
